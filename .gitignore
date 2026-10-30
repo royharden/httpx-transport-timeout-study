@@ -1,0 +1,6 @@
+.venv/
+venv/
+upstream/
+tmp/
+__pycache__/
+*.pyc
